@@ -103,3 +103,162 @@
     padding-left: 40px;
   }
 }
+
+/* =========================================
+   AI-for-KOS: Mizzou-inspired visual design
+   ========================================= */
+
+/* General website appearance */
+
+body {
+  background: #171717;
+  color: #333333;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+/* Wider content area */
+
+.inner {
+  max-width: 1000px;
+  padding-left: 25px;
+  padding-right: 25px;
+}
+
+/* Website header */
+
+#header_wrap {
+  background: #171717;
+}
+
+#header_wrap .inner {
+  padding-top: 40px;
+  padding-bottom: 35px;
+}
+
+#project_title {
+  color: #F1B82D;
+  font-size: 42px;
+  font-weight: 700;
+  text-shadow: none;
+  letter-spacing: 0;
+}
+
+#project_tagline {
+  color: #FFFFFF;
+  font-size: 20px;
+  font-weight: 400;
+  text-shadow: none;
+  background: none;
+}
+
+/* Gold navigation bar */
+
+.site-navigation {
+  background-color: #F1B82D;
+  border-bottom: 1px solid #D4A020;
+}
+
+.site-navigation a {
+  color: #171717;
+  font-weight: 600;
+  padding: 16px 24px;
+}
+
+.site-navigation a:hover,
+.site-navigation a:focus {
+  background-color: #171717;
+  color: #F1B82D;
+}
+
+/* Dropdown menus */
+
+.site-navigation .dropdown {
+  background-color: #171717;
+  border-top: 3px solid #F1B82D;
+  box-shadow: 0 5px 12px rgba(0, 0, 0, 0.2);
+}
+
+.site-navigation .dropdown a {
+  color: #FFFFFF;
+  font-weight: 400;
+}
+
+.site-navigation .dropdown a:hover,
+.site-navigation .dropdown a:focus {
+  background-color: #F1B82D;
+  color: #171717;
+}
+
+.site-navigation a:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: -4px;
+}
+
+/* Main page content */
+
+#main_content_wrap {
+  background: #FFFFFF;
+  border: none;
+  min-height: 350px;
+}
+
+#main_content {
+  padding-top: 45px;
+  padding-bottom: 60px;
+}
+
+#main_content h1 {
+  color: #171717;
+  font-size: 34px;
+  text-shadow: none;
+  letter-spacing: 0;
+  border-bottom: 3px solid #F1B82D;
+  padding-bottom: 12px;
+  margin-bottom: 25px;
+}
+
+#main_content h2 {
+  color: #171717;
+  background: none;
+  border-bottom: 1px solid #DDDDDD;
+  padding-bottom: 10px;
+}
+
+#main_content p {
+  color: #333333;
+  line-height: 1.8;
+}
+
+#main_content a {
+  color: #805A00;
+}
+
+/* Website footer */
+
+#footer_wrap {
+  background: #171717;
+  border-top: 4px solid #F1B82D;
+}
+
+#footer_wrap .inner {
+  padding-top: 30px;
+  padding-bottom: 30px;
+}
+
+#footer_wrap p {
+  color: #DDDDDD;
+  font-size: 14px;
+}
+
+#footer_wrap p:first-child {
+  color: #F1B82D;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+#footer_wrap a {
+  color: #F1B82D;
+}
+
